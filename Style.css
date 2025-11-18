@@ -1,0 +1,347 @@
+/* Estilos de elementos generales*/
+body
+{
+    /*fondo, margenes, color y estilo de letra*/
+    background-image: url(https://i.pinimg.com/736x/1e/0a/aa/1e0aaadf5c7456d9990f7711152cfe6c.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin:0;
+    padding:0;
+    color: white;
+    font-family: "Lato", sans-serif;
+    font-style: normal; 
+}
+
+h2,h1
+{
+    /*centrar titulos*/
+    text-align: center;
+    font-size: 2.5rem;
+}
+p
+{
+    font-size: 1.5rem;
+}
+a
+{
+    /*estilo de links*/
+    text-decoration: none;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 2rem;
+}
+
+section
+{
+    /*Estilo de secciones, centradas*/
+   display: grid; 
+   place-items: center;
+   align-content: center;
+   min-height: 100vh;
+}
+
+/*Estilos de clases*/
+.fondo
+{
+    background-color: rgba(28, 28, 28, 0.5);
+}
+.banner-container
+{
+    /*Contenedor del banner principal*/
+    background-color: black;
+    width: 100%;
+    
+}
+.main-banner
+{
+    /*Ajuste de contenido del banner*/
+    display: block;
+    padding-left: 30%;
+    height: auto;
+    width: 40%;
+}
+/*clases para la funcion del js*/
+.hidden
+{
+    /*desaparece*/
+    opacity: 0;
+    /*aplica filtro blur*/
+    filter: blur(5px);
+    /*Iniciar animacion desde la izquierda*/
+    transform: translateX(-100%);
+    /*transiciona todos los objetos con duración de 1 segundo*/
+    transition: all 1s;
+}
+.show
+{
+    /*aparece*/
+    opacity: 1;
+    /*NO aplica filtro blur*/
+    filter: blur(0);
+    /*Se mantiene a la derecha o como este alineado el contenido*/
+    transform: translateX(0);
+}
+.welcome-section
+{
+    /*Alinamiento horizontal*/
+    display: flex;
+    /*Acomodar los objetos con 20% de distancia desde la izquierda de la pantalla despues de la animacion*/
+    padding-left: 15%;
+}
+
+.welcome-message
+{
+    /*Acomodar el texto que aparezca uno encima del otro*/
+    display: block;
+    text-align: center;
+}
+.welcome-section img
+{
+    /*Tamaño de imagen*/
+    width: 20%;
+    height: auto;
+    /*Espacio entre la imagen y texto*/
+    padding-right: 200px;
+}
+.map
+{
+    /*Posicion de la seccion*/
+    display: flex;
+    padding-left: 5%;
+    
+}
+
+/*estilo del div que contiene la lista de lugares*/
+.map-places
+{
+    display: block;
+    margin-left: -200px;
+    margin-top: 100px;
+}
+/*Seleccionar los hijos de la clase map*/
+.map:nth-child(2)
+{
+    /*Atrasar la animacion, empezamos en el 2 para tomar como referencia el primer elemento*/
+    transition-delay: 200ms;
+    
+}
+.map:nth-child(3)
+{
+    transition-delay: 300ms;
+}
+.map:nth-child(4)
+{
+    
+    transition-delay: 400ms;
+}
+.map:nth-child(5)
+{
+    transition-delay: 500ms; 
+}
+.map:nth-child(6)
+{
+    transition-delay: 600ms;
+}
+.map:nth-child(7)
+{
+    transition-delay: 700ms;
+}
+.map:nth-child(8)
+{
+    transition-delay: 800ms;
+}
+.map:nth-child(9)
+{
+    transition-delay: 900ms;
+}
+/* estilos de el mapa*/
+.map img
+{
+    margin-right: 300px;
+    
+}
+.fondo-place
+{
+    background-color: rgb(31, 97, 60);
+  
+}
+
+.fondo-place:hover 
+{
+    background-color:rgb(18, 57, 35);
+    transition-duration: 0.1s ,0.1ms;
+}
+
+
+/*estilos de la lista (texto)*/
+.place
+{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    
+}
+.metro-station
+{
+    display: flex;
+}
+.fondo-eplace
+{
+    background-color: rgba(88, 24, 69 , 0.2);
+    border-radius: 22px;
+    padding-bottom: 2%;
+}
+.fondo-eplace2
+{
+    background-color: rgba(196, 200, 202 , 0.2);
+    border-radius: 22px;
+    padding-bottom: 2%;
+}
+/*Contenedor de los sitios*/
+.contenedor
+{
+    display: flex;
+}
+
+.contenedor img
+{
+    width: auto;
+    height: 400px;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+
+.contenedor p 
+{
+    padding-left: 1%;
+    margin-right: 1.5%;
+}
+/*Mr raccon*/
+.mr-raccoon {
+    margin-top: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem; 
+    text-align: center;
+    padding: 2rem;
+    flex-direction: column;
+}
+
+.mr-raccoon-bg {
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.MrRaccoon-name {
+    flex: 1;
+}
+
+.MrRaccoon-text {
+    flex: 2;
+}
+
+.mr-raccoon h2 {
+    color: #ffffff;
+    font-size: 90px;
+}
+
+.mr-raccoon p {
+    color: #ffffff;
+    font-size: 35px;
+}
+/*Warning section*/
+.Warning
+{
+    background-color: rgba(242, 3, 3, 0.5);
+    width: 100%;
+}
+.Warning h1,p
+{
+    text-align: center;
+}
+.Warning h1
+{
+    font-size: 3.5rem;
+}
+.Warning p
+{
+    font-size: 3rem;
+}
+.Warning iframe
+{
+    width: 1204px;
+    height: 865px;
+    padding-left: 30%;
+    padding-bottom: 1%;
+}
+/*Galeria*/
+.swiper
+{
+    width: 100%;
+    padding: 150px 0px 50px 0px;
+}
+.swiper-slide
+{
+    width: 400px;
+    height: 800px;
+    background-color: #323232;
+    box-shadow: 0 0 20px rgba(0,0,0,4);
+    padding: 40px;
+    text-align: center;
+}
+.virus-content
+{
+    display: block;
+    
+}
+.virus-text
+{
+    flex-basis: 50%;
+    text-align: left;
+}
+.virus-text span
+{
+    font-size: 25px;
+    color:red;
+    font-weight: bold;
+}
+.virus-text h3
+{
+    font-size: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+.virus-text p
+{
+    font-size: 14px;
+    color: #c4c4c4;
+}
+
+.virus-img
+{
+    flex-basis: 50%;
+    text-align: center;
+}
+
+.virus-img img
+{
+    width: 60%;
+    height: auto;
+}
+.footer
+{
+    background-color: black;
+    color: #fff;
+    padding: 20px;
+}
+/*Queries*/
+@media(prefers-reducted-motion)
+{
+    /*Por si quieren cancelar la animacion*/
+    .hidden
+    {
+        transition: none;
+    }
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/25d5851d-204c-4d9e-a61a-1895e0298a39/d31nwrg-27d19465-c15d-4d97-8611-e05cc6cbfb85.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzI1ZDU4NTFkLTIwNGMtNGQ5ZS1hNjFhLTE4OTVlMDI5OGEzOVwvZDMxbndyZy0yN2QxOTQ2NS1jMTVkLTRkOTctODYxMS1lMDVjYzZjYmZiODUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.zXSoH4_ZdkH_gboSMKbdCtHXslH1ylWn6ZqYJE6YJAk">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/> <!--Libreria de swiper-->
+    <link rel="stylesheet" href="Style.css">
+    <script  defer src="app.js"></script><!--Unir el documento de js, defer hace que cargue despues que el body del  html-->
+    <title>Raccoon City</title>
+</head>
+<body>
+
+    <header> <!--IMAGE AND MENU-->
+        <div class="banner-container">
+            <img class="main-banner"  src="https://i.pinimg.com/564x/e7/66/bf/e766bfed2db221334c38880daf3f412d.jpg"></img>
+        </div>
+    </header>
+
+    <body class="fondo"><!--Content-->
+
+        <section class="hidden welcome-section "><!--Bienvenida-->
+            <img src="https://i.pinimg.com/originals/37/7a/fc/377afc843e642363ca192f52244900fa.png">
+            <div class="Welcome-message">
+                <h1>Welcome to Raccoon city! Home of Umbrella</h1>
+                <p>
+                    Enjoy your time exploring!
+                    <br>
+                    if there's anything you need assistance with, our friendly locals and businesses are here to make your stay truly unforgettable.
+                    <br>
+                    Thank you for considering Raccoon City as your destination. We look forward to being a part of your journey!</p> 
+            </div>
+        </section>
+
+        <!--<img src="https://www.freeiconspng.com/thumbs/blood-splatter-png/blood-splatter-png-image-0.png">-->
+        <!--https://steamuserimages-a.akamaihd.net/ugc/29594621703886480/86174DD1B600C64A4A9A89BCEB72317F2CCDD2F5/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false-->
+        
+        <section id="Map" > <!--Map-->
+            <h2>Raccoon city's map! feel welcome to visit any of these places</h2>
+           
+                <!--Cada elemento hereda la clase map por su seccion y hidden para que aparezca y desaparezca, estan en un div separado para poder identificarse por objeto-->
+                <div class="map">
+                    <div class="map hidden"><!--Map hidden child 1-->
+                        <img src="https://i.pinimg.com/originals/61/1c/84/611c84ee6a4a24ab97740cedf8efe9ab.jpg">
+                    </div>
+
+                    <div class="map-places place ">
+                        <div class="map hidden place fondo-place"><!--Map hidden child 2-->
+                            <a href="#RPD">Raccoon city police department</a>
+                        </div>
+    
+                        <div class="map hidden place  fondo-place"><!--Map hidden child 3-->
+                            <a href="#Hospital">Spencer memorial Hospital</a>
+                        </div>
+    
+                        <div class="map hidden place fondo-place"><!--Map hidden child 4-->
+                            <a href="#Forest">Raccoon city forest</a>
+                        </div>
+                        
+                        <div class="map hidden place fondo-place"><!--Map hidden child 6-->
+                            <a href="#Metro">Raccoon city metro station</a>
+                        </div>
+
+                        <div class="map hidden place fondo-place"><!--Map hidden child 5-->
+                            <a href="#Zoo">Raccoon city zoo</a>
+                        </div>
+    
+                        <div class="map hidden place fondo-place"><!--Map hidden child 8-->
+                            <a href="#Donuts">Moon's Donut</a>
+                        </div>
+    
+                        <div class="map hidden place fondo-place"><!--Map hidden child 7-->
+                            <a href="#Orphanage">Raccoon city orphanage</a>
+                        </div>
+    
+                        <div class="map hidden place fondo-place"><!--Map hidden child 9-->
+                            <a href="#Toys">Toy uncle</a>
+                        </div>    
+                    </div>
+                </div>    
+            
+        </section>
+        <!--Lugares-->
+        <section>
+            <div id="RPD" ><!--RPD-->
+                <h2>Raccoon city police department</h2>
+                <div class="contenedor ">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/2/23/Raccoon_Police_Station.png">
+                    <p>
+                        The Raccoon Police Department, known by its full name Raccoon City Police Department and commonly abbreviated as "RPD", is a municipal law enforcement agency which serves Raccoon City in Arklay County, United States.
+                        The Raccoon Police Department was established in 1969, when the then-city's rapid expansion necessitated a dedicated police force beyond the Arklay County Sheriff's Department (ASD).
+                         Raccoon's art museum, which had closed down, was purchased by the RPD the same year to be used as their base of operations, the Raccoon Police Station.
+                    </p>
+                    <img src="https://cdn.mos.cms.futurecdn.net/2tyH4JvhHprt95jBntPyBZ.jpg">
+                </div> 
+            </div>
+            
+
+            <div id="Hospital" ><!--Spencer memorial Hospital-->
+                <h2>Spencer memorial Hospital</h2>
+                <div class="contenedor">
+                    <p>
+                        The Heart of Raccoon City's Healthcare.
+                        <br>
+                        Spencer Memorial Hospital was meticulously
+                        designed by the Spencer Foundation to serve
+                        as the backbone of medical care throughout
+                        the region.
+                        <br>
+                        In addition to our state-of-the-art outpatient
+                        wing and spacious inpatient wing, we boast one
+                        of the country's largest research wings, where
+                        we conduct clinical trials for new drugs that will
+                        change the face of medicine across the United
+                        States and the world.
+                    </p>
+                    <img src="https://www.evilresource.com/images/data/full/re3remake/hospital-map.png">
+                </div>
+                
+            </div>
+
+            <div id="Forest" ><!--Forest-->
+                <h2>Raccoon city forest</h2>
+                <div class="contenedor">
+                    <img src="https://residentevilpodcast.com/wp-content/uploads/2021/09/arklaymountains.jpg">
+                    <p>
+                        The Raccoon Forest is an expansive forest that lies north of the ruins of Raccoon City.
+                        It is considered to be an old-growth forest, that is a forest that has attained great age and biodiversity without significant human interference. 
+                        The Arklay Mountains are located within the forest, on its western side.
+                        The forest has had fairly limited human influence outside of the establishment of Raccoon City downhill. The only known settlement within the forest is Stone Ville. 
+                        A hospital was also located deep into the forest, and may have been close to this community.
+                    </p>
+                </div>
+            </div>
+
+
+            <div id="Metro" ><!--metro-->
+                <h2>Raccoon city metro station</h2>
+                <div class="contenedor">
+                    <img src="https://i.blogs.es/090f27/040420-re3-metro/1366_2000.jpeg">
+                    <p>
+                        The Raccoon City Metro is a huge underground system of tunnels running through the city.
+                        It's used to transport supplies, equipment, and personnel quickly and safely, and it's the fastest way to get around town without having to worry about traffic jams. 
+                        It's also the only way some people can travel to work due to the frequent road closures caused by zombie outbreaks.
+                        <br>
+                        The stations are:
+                        <br>
+                        Central Station
+                        <br>
+                        University Station
+                        <br>
+                        Residential Station
+                        <br>
+                        Spencer Estate Station
+                        <br>
+                        Arklay Hospital Station
+                        <br>
+                        Umbrella Facility (under construction)
+                    </p>
+                    <img src="https://www.biohazardfrance.net/NEWS_IMAGES/re3_remake/2020.03.18/red-stone-station.jpg">
+                </div>  
+            </div>
+
+            <div id="Zoo" ><!--zoo-->
+                <h2>Raccoon city zoo</h2>
+                <div class="contenedor">
+                    <p>
+                        Raccoon Zoo (or Raccoon City Zoo) was a tourist attraction in the Midwestern community of Raccoon City, not far from the center of the city.
+                        It was located on the western side of the Circular River and was near a tram station that provided the zoo with tourists on weekends.
+                        The zoo was opened as early as 1978, with an annual parade involving elaborately-dressed elephants conducted until 1983.   
+                    </p>
+                    <img src="https://i.redd.it/despite-being-overlooked-by-most-people-re-outbreaks-v0-qgk2e4s9twt81.png?width=1920&format=png&auto=webp&s=01096c80403af20ccf49d27c079f319669c21506">
+                </div>
+            </div>
+
+
+            <div id="Donuts" ><!--moon Donuts-->
+                <h2>Moon's Donuts</h2>
+                <div class="contenedor">
+                    <img src="https://i.redd.it/4o3vpcoz1q8a1.jpg">
+                    <p>
+                        Moon's Donuts is a single-story donut shop located Downtown Raccoon City. It is located in a small plaza in between Park Street and Restone Street, along with Jim's Crabs and a small women's' boutique store called Rich Cloths. The plaza also had with stairs that lead one to Redstone Street, and the Toy Uncle's Superstore. The main interior of the store is divided into two main sections with most of the building being taken up by the dining area along with a main display counter where customers could pick out their donuts. In the back, linked to the dining area by a small hallway, is a small Kitchin that has a few automatic donut making machines along with other baking supplies.
+                    </p>
+                </div>
+            </div>
+
+            <div id="Orphanage" ><!--orphanage-->
+                <h2>Raccoon city orphanage</h2>
+                <div class="contenedor">
+                    <img src="https://pbs.twimg.com/media/EodpAeaXIAAlWPr.jpg">
+                    <p>
+                        Founded at some point before 1998 with donations raised from the city's residents, the Raccoon City Orphanage secretly operated as an Umbrella facility associated with the Arklay Laboratory and NEST.Children were raised there as candidates for viral weapons research, and subjected to constant injections and tests by doctors.To limit information leaks, children were not allowed out of the grounds or to make phone calls
+                    </p>
+                    <img src="https://external-preview.redd.it/MpHe-2l3bMJoxA65Xx4HhwK0Lp-TXF2Wztrul05lFOw.jpg?auto=webp&s=f62d6ce1342dd9c5648f17a015e0194b57f47db5">
+                </div>
+            </div>
+
+            <div id="Toys" ><!--Toy Uncle-->
+                <h2>Toy Uncle</h2>
+                <div class="contenedor">
+                    <p>
+                        Toy Uncle was founded in 1973 at Raccoon City's Crystal Promenade, a small shopping plaza in the Downtown area by Redstone Street, by Charlie McBergen. The store was evidently very popular with Raccoon City's children and sold a variety of toys such as toy cars, water guns and Mega Man action figures (the latter at buy one, get 50% off). Additionally, the store also bought old toys. In 1998, the store had been celebrating 25 years of service by running a promotion of Charlie Dolls. These limited edition handcrafted bobbleheads paid homage to an earlier design based on the likeness of McBergen himself, but were very fragile owing to being made of porcelain.
+                    </p>
+                    <img src="https://images.squarespace-cdn.com/content/v1/55ef0e29e4b099e22cdc9eea/1584909434781-MFQ5P9GXK1PRG8PE22S4/re3-bobble-cover.jpg?format=500w">
+                </div>
+            </div>
+
+        </section>
+
+        <br>
+
+        <section id="MrRaccoon" class="mr-raccoon-section "><!--Mr Raccoon-->
+            <div class="mr-raccoon">
+                <img class="mr-raccoon-bg" src="https://static.wikia.nocookie.net/residentevil/images/c/c6/Resident_Evil_25th_Anniversary_Content_%2840.5%29.png/revision/latest?cb=20210322172621">
+                <div class="MrRaccoon-name hidden">
+                    <h2>Mr.Raccoon</h2>
+                </div> 
+                <br>
+                <div class="MrRaccoon-text hidden">
+                    <p>
+                        Mr. Raccoon is the Raccoon Zoo's official mascot, make sure you can get your Mr. Raccoon figure at the Raccoon City zoo's gift-shop as well asint other businesses all around Raccoon City!
+                    </p>
+                </div>
+            </div>       
+        </section>
+        <br>
+    </body>
+
+    <!--Advertencia-->
+    <section id="Warning">
+        <div class="Warning">
+            <h1>WARNING!</h1>
+            <p>
+                Raccon City has been infected by a strange virus, please read further information about the outbreak and leave the city ASAP!
+            </p>
+            
+            <div>
+                    <iframe muted="muted" src="https://www.youtube.com/embed/oGI5Kga9OcY?autoplay=1&mute=1&loop=1" title="YouTube video player" frameborder="0"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            
+        </div>
+    </section>
+    
+    <section id="Galerie"><!--Galeria de fotos-->
+        <div class="swiper mySwiper"><!--Div con las clases-->
+            <div class="swiper-wrapper"><!--Swiper wrapper-->
+                <!--Virus 1-->
+                <div class="swiper-slide"><!--Agregar el slide-->
+                    <div class="virus-content"><!--informacion de el virus-->
+                        <div class="virus-text"><!--Texto/informacion del virus-->
+                            <span>Tyrant T-103</span>
+                            <h3>Mr. X</h3>
+                        </div>
+                        <div class="virus-img"><!--imagen del virus-->
+                            <img  src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cd8194ce-75b8-4b12-b51e-20d230a3cf9a/dd1wgmy-31a90792-5535-437b-b24f-e199d59d5271.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2NkODE5NGNlLTc1YjgtNGIxMi1iNTFlLTIwZDIzMGEzY2Y5YVwvZGQxd2dteS0zMWE5MDc5Mi01NTM1LTQzN2ItYjI0Zi1lMTk5ZDU5ZDUyNzEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.vUZYSP6FVpl3FPexQmwoTbvurdOJ73CNrJUnNqsV64c">
+                        </div>
+                        <br>
+                        <p>The T-103 can be programmed to follow trails, which provides it with a limited ability to identify friend from foe.</p>
+                    </div>
+                </div>
+                
+                <!--fin virus 1-->
+
+                <!--virus 2-->
+                <div class="swiper-slide"><!--Agregar el slide-->
+                    <div class="virus-content"><!--informacion de el virus-->
+                        <div class="virus-text"><!--Texto/informacion del virus-->
+                            <span>T-type</span>
+                            <h3>Nemesis</h3>
+                        </div>
+                        <div class="virus-img"><!--imagen del virus-->
+                            <img  src="https://www.giantbomb.com/a/uploads/scale_medium/46/462814/3191433-8540871428-latest">
+                        </div>
+                        <br>
+                        <p>
+                            The Nemesis-T Types were the culmination of the Nemesis Project with the successful implantation of NE-α parasites within T-103 hosts, presenting Umbrella with a highly intelligent and powerful creature.
+                        </p>
+                    </div>
+                </div>
+                <!--Fin virus 2-->
+
+                <!--virus 3-->
+                <div class="swiper-slide"><!--Agregar el slide-->
+                    <div class="virus-content"><!--informacion de el virus-->
+                        <div class="virus-text"><!--Texto/informacion del virus-->
+                            <span>V-ACT mutation of T-virus</span>
+                            <h3>Licker</h3>
+                        </div>
+                        <div class="virus-img"><!--imagen del virus-->
+                            <img  src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5f513343-52b3-479b-8520-3c19938ee3be/d6l034r-4ea6b158-37b8-412d-8ede-632b6cabfb99.png/v1/fill/w_635,h_1259/licker_by_jaimito89_d6l034r-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzE3MyIsInBhdGgiOiJcL2ZcLzVmNTEzMzQzLTUyYjMtNDc5Yi04NTIwLTNjMTk5MzhlZTNiZVwvZDZsMDM0ci00ZWE2YjE1OC0zN2I4LTQxMmQtOGVkZS02MzJiNmNhYmZiOTkucG5nIiwid2lkdGgiOiI8PTE2MDAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.Cods97B5iSrv29k-A6P4MRv1Rkb9lRyhYVlrbdsBMwo">
+                        </div>
+                        <p>
+                            Lickers are an irregular mutant resulting from a rare secondary metamorphosis (V-ACT) of Zombies infected with an unnamed variant of the ε strain.
+                        </p>
+                    </div>
+                </div>
+                <!--Fin virus 3-->
+
+                <!--virus 4-->
+                <div class="swiper-slide"><!--Agregar el slide-->
+                    <div class="virus-content"><!--informacion de el virus-->
+                        <div class="virus-text"><!--Texto/informacion del virus-->
+                            <span>T-virus</span>
+                            <h3>Zombie</h3>
+                        </div>
+                        <div class="virus-img"><!--imagen del virus-->
+                            <img src="https://i.pinimg.com/originals/a2/22/fd/a222fde08790c9c37f598e4069827b3c.png">
+                        </div>
+                        <p>
+                            The researchers at the Umbrella Corporation called them "zombies" in reference to the Haitian Folklore zombies, which are said to be recently dead bodies reanimated by necromancers for use as slave labor.
+                        </p>
+                    </div>
+                </div>
+                <!--Fin virus 4-->
+            </div><!-- fin Swiper wrapper-->
+        </div><!-- fin del Div con las clases-->
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script><!--Script de swiper-->
+    <footer>
+            <div class="footer"> 
+                
+                <p>
+                    &copy Raccon City is a fictional city in the universe of Resident Evil owned by Capcom.Co
+                    <br>
+                    web page made by Anna Yuritzi Silva Pérez UPSRJ isw-25
+                </p>
+            </div>
+
+    </footer>
+</body>
+</html>
